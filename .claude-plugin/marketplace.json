@@ -1,0 +1,20 @@
+{
+  "name": "anyfile-skills",
+  "owner": {
+    "name": "anyfile",
+    "url": "https://www.anyfile.top"
+  },
+  "metadata": {
+    "description": "Let agents read local binary, proprietary, archive, and database files with the read-only anyfile CLI."
+  },
+  "plugins": [
+    {
+      "name": "anyfile",
+      "description": "Inspect, extract, SQL-query, and render local files that plain text tools cannot read (PDF, Office, SQLite, PST, plist, HDF5, CAD, 3D, RAW, and more). Runs locally via npx anyfile.",
+      "source": "./",
+      "license": "Apache-2.0",
+      "homepage": "https://www.anyfile.top/en/agent",
+      "repository": "https://github.com/tianzhipeng-git/anyfile-skills"
+    }
+  ]
+}
