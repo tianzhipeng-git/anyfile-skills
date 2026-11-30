@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "anyfile",
-      "description": "Inspect, extract, SQL-query, and render local files that plain text tools cannot read (PDF, Office, SQLite, PST, plist, HDF5, CAD, 3D, RAW, and more). Runs locally via npx anyfile.",
+      "description": "Inspect, extract, SQL-query, and render local files that plain text tools cannot read (PDF, Office, SQLite, PST, plist, HDF5, CAD, 3D, RAW, and more). Runs locally via npx anyfile-cli.",
       "source": "./",
       "license": "Apache-2.0",
       "homepage": "https://www.anyfile.top/en/agent",

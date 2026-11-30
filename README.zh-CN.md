@@ -2,9 +2,9 @@
 
 [English](README.md) · 简体中文
 
-[anyfile](https://www.npmjs.com/package/anyfile) 的 Agent Skill。`anyfile` Skill 教能执行命令行的 Agent（Claude Code、Codex、Cursor、Gemini CLI 等）读取普通文本工具读不了的本地文件：PDF、Office、SQLite/DuckDB、Outlook PST、Apple plist、HDF5、SPSS、EPUB、压缩包、PSD/EXR/HEIC/RAW、DWG/DXF/IFC/STEP、3D 模型等。Skill 通过 `anyfile` CLI 先识别文件，再提取结构化文本、执行只读 SQL 或渲染 PNG 预览。全部在本机运行，文件不会上传。
+[anyfile-cli](https://www.npmjs.com/package/anyfile-cli) 的 Agent Skill。`anyfile` Skill 教能执行命令行的 Agent（Claude Code、Codex、Cursor、Gemini CLI 等）读取普通文本工具读不了的本地文件：PDF、Office、SQLite/DuckDB、Outlook PST、Apple plist、HDF5、SPSS、EPUB、压缩包、PSD/EXR/HEIC/RAW、DWG/DXF/IFC/STEP、3D 模型等。Skill 通过 `anyfile` CLI 先识别文件，再提取结构化文本、执行只读 SQL 或渲染 PNG 预览。全部在本机运行，文件不会上传。
 
-需要 Node.js 24+。Agent 通过 `npx -y anyfile` 调用 CLI，也可以用 `npm i -g anyfile` 安装。
+需要 Node.js 24+。Agent 通过 `npx -y anyfile-cli` 调用 CLI，也可以用 `npm i -g anyfile-cli` 安装。
 
 ## 安装
 
@@ -26,7 +26,7 @@ Claude Code 插件市场：
 不能执行命令行的客户端（Claude Desktop、聊天应用等）请改用同一 npm 包提供的 MCP 服务，不需要安装 Skill：
 
 ```json
-{ "mcpServers": { "anyfile": { "command": "npx", "args": ["-y", "anyfile", "mcp", "--allow-dir", "/abs/path/to/files"] } } }
+{ "mcpServers": { "anyfile": { "command": "npx", "args": ["-y", "anyfile-cli", "mcp", "--allow-dir", "/abs/path/to/files"] } } }
 ```
 
 完整说明：[anyfile.top/zh-CN/agent](https://www.anyfile.top/zh-CN/agent)
